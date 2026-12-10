@@ -92,6 +92,13 @@ class Profile:
     links: list[str]
     actions: list[Link]
     posts: list[Post]
+    bio: str = ""  # the "👋" line
+    location: str = ""  # the "🌍" line
+
+    @property
+    def link(self) -> str:
+        """The capsuleer's own link (Station shows at most one)."""
+        return self.links[0] if self.links else ""
 
 
 def _author(link: Link) -> tuple[str, str] | None:
@@ -262,7 +269,16 @@ def parse_profile(lines: list[gemtext.Line]) -> Profile:
         links=links,
         actions=gemtext.links(_section(sections, "Actions")),
         posts=parse_posts(_section(sections, "Logs")),
+        bio=_field(about, "👋"),
+        location=_field(about, "🌍"),
     )
+
+
+def _field(about: list[str], marker: str) -> str:
+    for line in about:
+        if line.startswith(marker):
+            return line.removeprefix(marker).strip()
+    return ""
 
 
 class Station:

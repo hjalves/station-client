@@ -46,6 +46,8 @@ def test_profile():
     assert (pr.name, pr.icon, pr.followers, pr.following, pr.logs) == ("dk", "☄️", 2, 3, 7)
     assert pr.docked == "4 years ago"
     assert pr.about == ["👋 SW Developer", "🌍 Portugal 🇵🇹"]
+    assert (pr.bio, pr.location, pr.link) == ("SW Developer", "Portugal 🇵🇹",
+                                              "gemini://gemini.hjalves.dev")
     assert pr.links == ["gemini://gemini.hjalves.dev"]
     assert len(pr.posts) == 7 and pr.posts[-1].text == "This is very cool"
 
@@ -83,3 +85,12 @@ def test_tinylog_keeps_markup_like_text():
     (p,) = parse_tinylog(src)
     assert p.text == "> quoted\n=> gemini://x/ not stats\n## not a date"
     assert (p.replies, p.thumbs) == (1, 1)
+
+
+def test_profile_without_location_or_link():
+    src = ("### 🛸 reala\n\n👋 newbie to gemini\n\n"
+           "🗣 Followers 0 · Following 0 · Logs 1 · Docked 2 days ago\n\n"
+           "### Actions\n=>/join 👋 Join Station\n### Logs\n")
+    pr = parse_profile(gemtext.parse(src))
+    assert (pr.name, pr.bio, pr.location, pr.link) == ("reala", "newbie to gemini", "", "")
+    assert pr.docked == "2 days ago"
