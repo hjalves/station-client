@@ -2,7 +2,7 @@ from pathlib import Path
 
 from station_client import gemtext
 from station_client.gemtext import Heading, Link, ListItem, Preformatted, Quote, Text
-from station_client.station import parse_posts, parse_profile, parse_thread
+from station_client.station import parse_front_page, parse_posts, parse_profile, parse_thread
 
 FIX = Path(__file__).parent / "fixtures"
 
@@ -94,3 +94,11 @@ def test_profile_without_location_or_link():
     pr = parse_profile(gemtext.parse(src))
     assert (pr.name, pr.bio, pr.location, pr.link) == ("reala", "newbie to gemini", "", "")
     assert pr.docked == "2 days ago"
+
+
+def test_front_page():
+    fp = parse_front_page(lines("home"))
+    assert fp.posts == parse_posts(lines("home"))
+    assert (fp.docked_total, fp.logs_total) == (2476, 10015)
+    assert fp.docked[0].name == "thoma" and fp.docked[0].age == "16 hours ago"
+    assert "jkossen" in [d.name for d in fp.docked] and len(fp.docked) >= 10

@@ -32,6 +32,9 @@ TINYLOG_DATE = re.compile(r"^## (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) UTC\s*$")
 TINYLOG_STATS = re.compile(
     r"^=>\s*(?P<url>\S+)\s+·\s*(?P<replies>\d+) Repl(?:y|ies)\s*·\s*(?P<thumbs>\d+) Thumbs?\s*$"
 )
+DOCKED = re.compile(r"^/([^/?#\s]+)$")
+DOCKED_LABEL = re.compile(r"(?P<name>\S+) docked ⏱ (?P<age>.+)$")
+DIAGNOSTICS = re.compile(r"Docked: (?P<docked>\d+) · 💬 Logs: (?P<logs>\d+)")
 PROFILE_STATS = re.compile(
     r"Followers (?P<followers>\d+) · Following (?P<following>\d+) · "
     r"Logs (?P<logs>\d+) · Docked (?P<docked>.+)"
@@ -78,6 +81,23 @@ class Thread:
     links: list[str]
     actions: list[Link]
     replies: list[Reply]
+
+
+@dataclass
+class Docked:
+    """A capsuleer who joined recently ("Docking Bay Activity")."""
+
+    name: str
+    age: str
+
+
+@dataclass
+class FrontPage:
+    posts: list[Post]
+    docked: list[Docked]
+    # "Station Diagnostics": capsuleers who ever joined, and logs (posts) in total.
+    docked_total: int | None = None
+    logs_total: int | None = None
 
 
 @dataclass
@@ -239,6 +259,26 @@ def parse_tinylog(source: str, base: str = BASE) -> list[Post]:
     return posts
 
 
+def parse_front_page(lines: list[gemtext.Line]) -> FrontPage:
+    sections = _sections(lines)
+    posts = parse_posts(_section(sections, "Latest Station Activity") or sections[0][1])
+    docked = []
+    for line in gemtext.links(_section(sections, "Docking Bay Activity")):
+        m, label = DOCKED.match(line.url), DOCKED_LABEL.search(line.label)
+        if m and label and label["name"] == m[1]:
+            docked.append(Docked(m[1], label["age"].strip()))
+    totals = None
+    for line in _section(sections, "Station Diagnostics"):
+        if isinstance(line, Text) and (totals := DIAGNOSTICS.search(line.text)):
+            break
+    return FrontPage(
+        posts=posts,
+        docked=docked,
+        docked_total=int(totals["docked"]) if totals else None,
+        logs_total=int(totals["logs"]) if totals else None,
+    )
+
+
 def parse_profile(lines: list[gemtext.Line]) -> Profile:
     sections = _sections(lines)
     name = icon = ""
@@ -306,10 +346,13 @@ class Station:
 
     # -- reading --------------------------------------------------------------
 
+    async def front_page(self) -> FrontPage:
+        """Latest posts, recent joins and Station's totals, in one request."""
+        return parse_front_page(await self.page("/"))
+
     async def feed(self) -> list[Post]:
         """Latest activity on the front page."""
-        sections = _sections(await self.page("/"))
-        return parse_posts(_section(sections, "Latest Station Activity") or sections[0][1])
+        return (await self.front_page()).posts
 
     async def profile(self, name: str) -> Profile:
         return parse_profile(await self.page(f"/{name.lstrip('/')}"))
