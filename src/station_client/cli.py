@@ -32,7 +32,8 @@ def _show_post(p: Post) -> None:
         stats = f"reply in {p.in_reply_to}'s post"
     else:
         stats = f"💬 {p.replies} · 👍 {p.thumbs}"
-    print(f"{p.icon} {p.author} · {p.age or ''} · {stats}".replace(" ·  ·", " ·"))
+    when = f"{p.created:%Y-%m-%d %H:%M} UTC" if p.created else p.age or ""
+    print(f"{p.icon} {p.author} · {when} · {stats}".lstrip().replace(" ·  ·", " ·"))
     print(_wrap(p.text))
     print(f"  → {p.path}\n")
 
@@ -92,6 +93,9 @@ async def run(args) -> int:
         for r in t.replies:
             print(f"{r.icon} {r.author} · {r.age}")
             print(_wrap(r.text) + "\n")
+    elif cmd == "tinylog":
+        for p in await st.tinylog(args.name):
+            _show_post(p)
     elif cmd == "search":
         for p in await st.search(args.query):
             _show_post(p)
@@ -130,6 +134,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("user", help="a capsuleer's profile and logs").add_argument("name")
     sub.add_parser("read", help="a post and its replies").add_argument(
         "path", help="e.g. /dk/f074014f834242339ed5c6c32b9ca502 or its full URL")
+    sub.add_parser("tinylog", help="all of a user's logs, with timestamps").add_argument("name")
     sub.add_parser("search", help="search logs and replies").add_argument("query")
     sub.add_parser("get", help="print a page's raw gemtext").add_argument("path")
     sub.add_parser("actions", help="action links on a page").add_argument(
@@ -168,3 +173,6 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     except KeyboardInterrupt:
         return 130
+    except BrokenPipeError:  # e.g. piped into head
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
+        return 0

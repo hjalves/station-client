@@ -8,6 +8,7 @@ uv sync
 uv run station feed                      # front-page activity
 uv run station user dk                   # profile + logs
 uv run station read /dk/f074014f834242339ed5c6c32b9ca502
+uv run station tinylog davep             # all of a user's logs, with UTC timestamps
 uv run station search kagi
 uv run station get /updates              # raw gemtext of any page
 ```
@@ -67,6 +68,11 @@ asyncio.run(main())
   sometimes times out on connect), accepts bodies that end without TLS close_notify.
 - Non-2x statuses come back as a `Response`, not exceptions. `with_query(url, text)`
   answers 1x input prompts.
+
+`Station.tinylog(name)` is the cheapest way to get a user's complete history: one
+request returns every post with its creation time (minute precision, UTC) and reply/thumb
+counts. Profile pages show 30 logs per page and only relative ages. Tinylogs have no
+author icon, and replies are only on thread pages.
 
 `station_client.gemtext.parse()` turns text/gemini into typed lines.
 

@@ -8,6 +8,7 @@ hard-coded URLs.
 
 from __future__ import annotations
 
+import datetime as dt
 import re
 from dataclasses import dataclass, field
 from urllib.parse import quote, urljoin
@@ -27,6 +28,10 @@ POST_STATS = re.compile(
 AGE = r"(?:\d+ \w+ ago|just now|now)"
 REPLY_END = re.compile(rf"^(?P<text>.*?)\s*·\s*(?P<age>{AGE})$")
 THREAD_META = re.compile(rf"^(?P<age>{AGE})(?:\s*·\s*👍\s*(?P<thumbed>.*))?$")
+TINYLOG_DATE = re.compile(r"^## (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) UTC\s*$")
+TINYLOG_STATS = re.compile(
+    r"^=>\s*(?P<url>\S+)\s+·\s*(?P<replies>\d+) Repl(?:y|ies)\s*·\s*(?P<thumbs>\d+) Thumbs?\s*$"
+)
 PROFILE_STATS = re.compile(
     r"Followers (?P<followers>\d+) · Following (?P<following>\d+) · "
     r"Logs (?P<logs>\d+) · Docked (?P<docked>.+)"
@@ -52,6 +57,7 @@ class Post:
     thumbs: int | None = None
     in_reply_to: str | None = None  # search results: a reply inside that user's post
     thumbed_by: list[str] = field(default_factory=list)
+    created: dt.datetime | None = None  # only known from tinylogs (minute precision, UTC)
 
     @property
     def id(self) -> str:
@@ -193,6 +199,39 @@ def parse_thread(lines: list[gemtext.Line], path: str = "") -> Thread:
     )
 
 
+def parse_tinylog(source: str, base: str = BASE) -> list[Post]:
+    """A user's tinylog (/<name>/tinylog): every post, newest first, with UTC timestamps.
+
+    Works on raw lines, not gemtext, because post text may contain lines that look like
+    markup (quotes, links) and must be kept verbatim.
+    """
+    author, posts, cur = "", [], None
+
+    def finish(stats):
+        created, body = cur
+        while body and not body[-1].strip():
+            body.pop()
+        path = "/" + stats["url"].removeprefix(base).lstrip("/")
+        posts.append(Post(author=author or path.split("/")[1], icon="", text=_join(body),
+                          path=path, replies=int(stats["replies"]),
+                          thumbs=int(stats["thumbs"]), created=created))
+
+    for line in source.splitlines():
+        if not author and cur is None and line.startswith("author:"):
+            author = line.removeprefix("author:").strip()
+        elif m := TINYLOG_DATE.match(line):
+            cur = (dt.datetime.strptime(m[1], "%Y-%m-%d %H:%M").replace(tzinfo=dt.UTC), [])
+        elif cur is not None:
+            if (m := TINYLOG_STATS.match(line)) and POST_PATH.match(
+                "/" + m["url"].removeprefix(base).lstrip("/")
+            ):
+                finish(m)
+                cur = None
+            else:
+                cur[1].append(line)
+    return posts
+
+
 def parse_profile(lines: list[gemtext.Line]) -> Profile:
     sections = _sections(lines)
     name = icon = ""
@@ -262,6 +301,13 @@ class Station:
     async def thread(self, path: str) -> Thread:
         path = "/" + path.removeprefix(self.base).lstrip("/")
         return parse_thread(await self.page(path), path)
+
+    async def tinylog(self, name: str) -> list[Post]:
+        """All of a user's posts with creation times (icons aren't included there)."""
+        resp = await self.get(f"/{name.strip('/')}/tinylog")
+        if resp.category != 2:
+            raise StationError(f"{resp.url}: {resp.status} {resp.meta}")
+        return parse_tinylog(resp.text, self.base)
 
     async def search(self, query: str) -> list[Post]:
         return parse_posts(await self.page("/search?" + quote(query, safe="")))

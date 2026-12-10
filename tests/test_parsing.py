@@ -55,3 +55,31 @@ def test_search_marks_replies():
     assert posts[0].author == "scottnm" and posts[0].in_reply_to == "dk"
     assert posts[0].replies is None
     assert posts[1].author == "dk" and posts[1].in_reply_to is None
+
+
+def test_tinylog():
+    import datetime as dt
+    from station_client.station import parse_tinylog
+
+    posts = parse_tinylog((FIX / "tinylog.gmi").read_text())
+    assert len(posts) == 7
+    p = posts[0]
+    assert p.author == "dk" and p.path == "/dk/f074014f834242339ed5c6c32b9ca502"
+    assert p.created == dt.datetime(2026, 12, 10, 16, 20, tzinfo=dt.UTC)
+    assert (p.replies, p.thumbs) == (2, 0)
+    assert p.text == ("Hi all! I’m hosting a capsule with a Kagi News client: "
+                      "gemini://news.hjalves.dev/\nAny tips or suggestions appreciated!")
+    assert posts[-1].text == "This is very cool"
+    # Same posts as the profile page, in the same order.
+    assert [q.path for q in posts] == [q.path for q in parse_profile(lines("user")).posts]
+
+
+def test_tinylog_keeps_markup_like_text():
+    from station_client.station import parse_tinylog
+
+    src = ("# u on Station\nauthor: u\n\n## 2026-01-02 03:04 UTC\n> quoted\n=> gemini://x/ not stats\n"
+           "## not a date\n\n=> gemini://station.martinrue.com/u/0123456789abcdef0123456789abcdef"
+           " · 1 Reply · 1 Thumb\n")
+    (p,) = parse_tinylog(src)
+    assert p.text == "> quoted\n=> gemini://x/ not stats\n## not a date"
+    assert (p.replies, p.thumbs) == (1, 1)
