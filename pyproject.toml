@@ -1,0 +1,24 @@
+[project]
+name = "station-client"
+version = "0.1.0"
+description = "Client for Station (gemini://station.martinrue.com/) and a small asyncio Gemini client"
+readme = "README.md"
+authors = [
+    { name = "Humberto Alves", email = "hjalves@live.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "cryptography>=51.0.1",
+]
+
+[project.scripts]
+station = "station_client:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

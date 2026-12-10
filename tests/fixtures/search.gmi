@@ -1,0 +1,88 @@
+```Station Logo
+                                  `                  *
+                              __          __, .__.
+                      _______/  |______,_/  |_|__|,____,.,____
+           *         /  ___/\   __\__  \\   __\  |/  _ \ /    \
+                     \___ \  |  |  / __ \|  | |  (  <_> )   |  \     *
+                    /____  > |__| (____  /__| |__|\____/|___|  /
+                         \/            \/                    \/
+
+                            – where capsuleers hang out –
+
+                                                         1;;i,  i;:i     `
+                :;1:    ;;t;                             1:it,  i::t;
+                ;:1;.  f1;Li    *                       1t:tt.  1:;t:
+       *        1,1i.  Ct:L1                            tt:t1. ;i,1t,
+                L:i1,  tf:Lt                   `        ti;fi  1i:ft
+                t;iC;  it:tt                            tiiL;  1;:ti
+                Lt;f;  ;L;i1.                          .i:if, ,t;if:
+                .1iii1fLCf1;iftfGLttfLf1t1tftffCfttfftfi1ttt1iii1i1,
+                  :fiLi1i;10GifiC80808GGLCGCGCtf00@G1fiG8f1iftC@t
+                .f;t@i  1i:@C.t:,;;;itCCffGff111l:iLt:.i0ti: .;GL.
+                ,f1f81  tt;0L       .ttttLCCfttft.     i;;t: ,;,i1      *
+    `           .1f;1f  if:f1            ;ii:         ,1;it, :;:i1
+                .:L11i  ;Li1:           ;iiii;        :1;11, :::1i
+                 :ii;   ;i;                           ;1:ti  i;;t;
+                                                       i;ti  1;1t
+
+           *                                                        `
+
+```
+
+
+### 🧐 13 results for: kagi
+=>/search 🔍 Search
+
+=>/scottnm 🐸 scottnm
+Oh though I suppose a lot of the niceness is just coming from the kagi source itself which is really just llm summarization  Hm. Idk how I feel about that as a whole but I certainly can’t say its an obvious choice when the alternatives are regular ad-bloated, barely functional sites
+=>/dk/f074014f834242339ed5c6c32b9ca502 💬 In reply to dk
+
+=>/dk ☄️ dk
+Hi all! I’m hosting a capsule with a Kagi News client: gemini://news.hjalves.dev/ Any tips or suggestions appreciated!
+=>/dk/f074014f834242339ed5c6c32b9ca502 💬 2 Replies · 0 Thumbs · 2 hours ago
+
+=>/lars_the_bear 👽 lars_the_bear
+I'm hoping the Kagi's Orion hits the big time before this madness affects all the other browsers. It's not that it's AI that bothers me, or even that it's installed "behind my back". What bothers me is the waste -- waste of storage, waste of bandwidth, waste of energy. And I've no dout this new development plays into Google's surveillance capitalism somewhere, because, you know.,. Google.
+=>/psyko/79d45c2cee8f46a1bfbe6314ab71c166 💬 In reply to psyko
+
+=>/thoughtterminatingcliche 👽 thoughtterminatingcliche
+Today I learned about Kagi's advancements, and a couple days ago about the RSS aggregator that featured at #2 on HN. I am VERY optimistic about the Small Net, and Thanks to everyone for be so welcoming!
+=>/thoughtterminatingcliche/809dfbbf94f7401696f2d2836924a6c9 💬 0 Replies · 1 Thumb · 8 months ago
+
+=>/71387 💤 71387
+I recently subscribed to Ente Photos to switch away from Google Photos and I can highly recommend it! They also offer "friendship" discounts for some other services from companies with similar goals, like a 3 month free trial for Kagi Search, which I'm also trying out atm. It's quite fast and results are good, not sure if it's worth paying for though.
+=>/71387/a5e041240aa34855ac3718f94dcd0225 💬 3 Replies · 0 Thumbs · 9 months ago
+
+=>/tomi 👽 tomi
+I was interested by this, also the thermal instant cameras for a nephew but I read somewhere that thermal papers were almost all loaded with BPAs and those that claim to be BPA free would contain stuff that has similar properties anyway. Exposure to BPA from thermal paper would be much much higher than the regular exposure we get with food packaging and some say cashiers should all wear gloves. This gave me a pause and I never bought one.
+=>/sava/d42dc4f12bac4561bfd225922aafa5f3 💬 In reply to sava
+
+=>/m_a_r_k 👽 m_a_r_k
+i switched to kagi and will never look back
+=>/b00ty4breakfast/c83106900ed94d4ab03cbc259af8465d 💬 In reply to b00ty4breakfast
+
+=>/lucifer_jehovah_smith 👽 lucifer_jehovah_smith
+@hanzbryx @darkghost The first question I'd be asking is whether we should "turn down the productivity knobs" so to speak.  Do we really need 79 brands of coffee, most of which vary in minor details like presentation or packaging?  Do we need medications to treat invented disorders like "restless leg syndrome"?  What I'm driving at is that this appears to be a social efficiency problem and not a "too few people to turn the gears on the machines" problem.
+=>/lucifer_jehovah_smith/a6c98e0317944160b73e2be71941c1cb 💬 In reply to lucifer_jehovah_smith
+
+=>/alexlevi 🤟 alexlevi
+I just wrote a post on how I set up custom search on my iphone with Brave and Kagi. gemini://alexlevi.smol.pub/custom-search-on-ios Maybe somebody will find it useful.
+=>/alexlevi/351cde84484a43139ee1188f64038537 💬 0 Replies · 2 Thumbs · 2 years ago
+
+=>/mcoffin 👽 mcoffin
+Experienced a rare instance of some poor packaging by my distro of choice. While I came up with a valid solution, it makes me appreciate the cross-coordination that goes in to that incredibly thankless job.
+=>/mcoffin/28d91d8781c8458f8f9c122c77f67525 💬 0 Replies · 0 Thumbs · 3 years ago
+
+=>/ssm 👽 ssm
+"Universal package management" has always just been glorified (somehow even more) bloated runtimes, and should never have been used as a replacement to traditional package management. It's convenient, but it's a hack to a problem that has many better answers (like using a packaging ecosystem that is already well supported).
+=>/ivanodin/93c795ca505f4c7ba1ff8189db5b783a 💬 In reply to ivanodin
+
+=>/moddedbear 👽 moddedbear
+I think of the major app packaging solutions, flatpak is the best. People who know what they're doing will almost always want to install from their distro's repos or even from source, but for an easy and quick way to install software it's fine. Not perfect, but fine.
+=>/scientiac/d229b5a75d984b4588dba159ece74866 💬 In reply to scientiac
+
+=>/marginalia 👽 marginalia
+I have no real gripes with the language itself, but the ecosystem seems extremely immature. Stage 4 framework cancer on one hand, and the comically insecure packaging system on the other.  It's like they're determined to repeat every mistake other languages have made, and invent a few new ones to boot.
+=>/martin/90887da80e274a1088bcaf5c922f4960 💬 In reply to martin
+
+

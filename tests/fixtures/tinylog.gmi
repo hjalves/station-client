@@ -1,0 +1,34 @@
+# dk on Station
+author: dk
+
+
+## 2026-12-10 16:20 UTC
+Hi all! I’m hosting a capsule with a Kagi News client: gemini://news.hjalves.dev/
+Any tips or suggestions appreciated!
+=> gemini://station.martinrue.com/dk/f074014f834242339ed5c6c32b9ca502 · 2 Replies · 0 Thumbs
+
+## 2026-12-02 21:16 UTC
+Writing from a Nintendo Switch!
+=> gemini://station.martinrue.com/dk/5ff031a1894b4be0b532c6b4a24d7267 · 3 Replies · 3 Thumbs
+
+## 2025-01-06 18:02 UTC
+I just recently started to learn Ukulele, it’s been so fun. But the popular websites to find tabs are so awful, that I prefer to just print them or write them by hand. I wonder if I could launch a capsule that collects Guitar/Ukulele tabs. Anyone knows if there’s already any capsule for this? Thanks!
+=> gemini://station.martinrue.com/dk/c76ed56478c344a282a7e1ba18c7433d · 6 Replies · 5 Thumbs
+
+## 2025-01-02 20:21 UTC
+Does anyone know of a microblogging platform that allows posting directly within the Gemini protocol? Something similar to Flounder. Thanks!
+=> gemini://station.martinrue.com/dk/2441578cd3f341b1b56cc0041cbf37ac · 3 Replies · 0 Thumbs
+
+## 2023-04-09 18:30 UTC
+Hello ^^ Hope you’re having a great weekend, everyone
+=> gemini://station.martinrue.com/dk/630c1c38fe894924a52611304d01abfa · 0 Replies · 2 Thumbs
+
+## 2022-11-02 02:22 UTC
+Is there any Mastodon server with Gemini support?
+=> gemini://station.martinrue.com/dk/94c62b79ca124961b74ce7e8d48c9c42 · 4 Replies · 1 Thumb
+
+## 2022-09-17 05:50 UTC
+This is very cool
+=> gemini://station.martinrue.com/dk/3cf7a65adb804cf89e6dc55950bea1e7 · 0 Replies · 4 Thumbs
+
+

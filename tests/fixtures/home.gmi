@@ -1,0 +1,241 @@
+```Station Logo
+                                  `                  *
+                              __          __, .__.
+                      _______/  |______,_/  |_|__|,____,.,____
+           *         /  ___/\   __\__  \\   __\  |/  _ \ /    \
+                     \___ \  |  |  / __ \|  | |  (  <_> )   |  \     *
+                    /____  > |__| (____  /__| |__|\____/|___|  /
+                         \/            \/                    \/
+
+                            – where capsuleers hang out –
+
+                                                         1;;i,  i;:i     `
+                :;1:    ;;t;                             1:it,  i::t;
+                ;:1;.  f1;Li    *                       1t:tt.  1:;t:
+       *        1,1i.  Ct:L1                            tt:t1. ;i,1t,
+                L:i1,  tf:Lt                   `        ti;fi  1i:ft
+                t;iC;  it:tt                            tiiL;  1;:ti
+                Lt;f;  ;L;i1.                          .i:if, ,t;if:
+                .1iii1fLCf1;iftfGLttfLf1t1tftffCfttfftfi1ttt1iii1i1,
+                  :fiLi1i;10GifiC80808GGLCGCGCtf00@G1fiG8f1iftC@t
+                .f;t@i  1i:@C.t:,;;;itCCffGff111l:iLt:.i0ti: .;GL.
+                ,f1f81  tt;0L       .ttttLCCfttft.     i;;t: ,;,i1      *
+    `           .1f;1f  if:f1            ;ii:         ,1;it, :;:i1
+                .:L11i  ;Li1:           ;iiii;        :1;11, :::1i
+                 :ii;   ;i;                           ;1:ti  i;;t;
+                                                       i;ti  1;1t
+
+           *                                                        `
+
+```
+
+
+### 🛰 Welcome
+
+=>/join 👋 Join Station
+=>/help 🧐 What's Station?
+=>/updates 📰 Recent Updates
+=>/search 🔍 Search
+### Latest Station Activity
+
+=>/dk ☄️ dk
+Hi all! I’m hosting a capsule with a Kagi News client: gemini://news.hjalves.dev/ Any tips or suggestions appreciated!
+=>/dk/f074014f834242339ed5c6c32b9ca502 💬 2 Replies · 0 Thumbs · 2 hours ago
+
+=>/jkossen 👽 jkossen
+My Guile Scheme code to convert my (new) Gemini capsule to web and atom feeds seems to work! There goes my excuse for not creating new content...
+=>/jkossen/e7cd75bb27db41498cf7c006cf881a56 💬 0 Replies · 1 Thumb · 3 hours ago
+
+=>/user6702822 👽 user6702822
+I've mainly been finishing artwork and stuff, and then posting them on my personal website. I still hope to make a microblog, for only me and myself, using nishinishi's Tegalog cgi software.
+=>/user6702822/5f126d4289e24ffbb67ee51bc10f4c67 💬 0 Replies · 0 Thumbs · 15 hours ago
+
+=>/71387 💤 71387
+Haven't been posting a lot recently! My trip to London is coming soon, very excited. Also I recently discovered the Japanese singer Mulasaki Ima (紫 今). I really recommend her songs, please have a listen if you are interested! Especially the song mero ...
+=>/71387/dd39f4dedeab41d88c2983f32b0b805b 💬 0 Replies · 1 Thumb · 20 hours ago
+
+=>/oysta 🐚 oysta
+I am pivoting to microfiche for my microblogging; I can support two followers on this new platform
+=>/oysta/06c3a58e1f06456f936877b815d58735 💬 2 Replies · 1 Thumb · 20 hours ago
+
+=>/ashnar 👽 ashnar
+Tried playing a "visual Novel" tonight. It seems I am not the target audience. Bit boring. In fact, most computer games I encounter post-MGS are tiresome.
+=>/ashnar/dc3900c55d1843898855017ebdf67ed0 💬 5 Replies · 0 Thumbs · 1 day ago
+
+=>/oysta 🐚 oysta
+I remember the days when the computer could tell you exactly, reliably, and unambiguously how much free space was available on a disk
+=>/oysta/8928cc30f9f94793b786ab442530dc3c 💬 8 Replies · 2 Thumbs · 1 day ago
+
+=>/davep 🪖 davep
+Back in September I got an email, out of the blue, from an engineering manager of a company who uses Textual in some way. Would I be interested in an opening they had? Huge amount of money. Requires on-site in London, San Francisco or New York.  I sa ...
+=>/davep/dcc1691f1ac34c05acb45282e242d263 💬 6 Replies · 6 Thumbs · 1 day ago
+
+=>/davep 🪖 davep
+Holy shit! Deadstick *finally* has a playable demo. Pretty sure I've had that on my Steam wishlist since 2018 and, from what I can see, it was first announced in 2017.  That means that it's legit taken longer to developed and release than GTAVI.
+=>/davep/69f3aa7867ff4f8da011e0eb55525669 💬 0 Replies · 1 Thumb · 2 days ago
+
+=>/reala 🛸 reala
+I find everything extremely overstimulating these days, so being in geminispace is refreshing beyond belief even if I am still super new to the culture and how everything works
+=>/reala/b32165a0bdbe45b7846e828c4642d7fc 💬 0 Replies · 6 Thumbs · 2 days ago
+
+=>/el3ctron 🛞 el3ctron
+happy little candles day for all of you! felíz día de velitas para todos!
+=>/el3ctron/aac708a5ce904e22aea7676d3defe6ed 💬 0 Replies · 1 Thumb · 2 days ago
+
+=>/wgx 👽 wgx
+due to popular demand, gemstash gemini://gemstash.link now supports gemini, https, gopher, and nex links! Go nuts... 🥜
+=>/wgx/3fe7f41ba08542f1b93c3c93f2a23f2b 💬 4 Replies · 6 Thumbs · 2 days ago
+
+=>/oysta 🐚 oysta
+We dance around the obvious a lot, but it needs to be stated plainly that the ideal political leadership model is to have a God-Emperor clad in sand trout who reigns for 10,000 years. Sorry, but you know it is true.
+=>/oysta/abc03c5149e44a7382f3a728d54c2a8b 💬 2 Replies · 2 Thumbs · 2 days ago
+
+=>/yazmeendessertrose 🌸 yazmeendessertrose
+gemini://yazmeendessertrose.gemcities.com/gemlog/2026-12-08.gmi Thank you everyone for welcoming me! Now here's a little vagueposting, if you don't mind...
+=>/yazmeendessertrose/9ccfe9debc054f4f91de490fa8303aeb 💬 0 Replies · 1 Thumb · 2 days ago
+
+=>/davep 🪖 davep
+I kind of got nerd sniped by a silly meme...  gemini://tilde.town/~davep/gemlog/2026-12-07-pleccative-a-python-implementation-of-pleccative-numbers.gmi Pleccative - A Python implementation of pleccative numbers
+=>/davep/b544f67ccd6a4bfda7109a6b7dd87591 💬 0 Replies · 3 Thumbs · 3 days ago
+
+=>/greenaxol35 🦎 greenaxol35
+It's so weird when it's the last week of school and there's barely anyone coming anymore and the teachers aren't even passing anything
+=>/greenaxol35/0e047adb9e114ef491328c6638a0f951 💬 0 Replies · 0 Thumbs · 3 days ago
+
+=>/wgx 👽 wgx
+remember del.icio.us?? Well I remade it (kinda) for Gemini 😀 gemini://gemstash.link/ have a look and create your own curated list of gemini faves
+=>/wgx/25e071fafe2a48e2aa12810f7e03098f 💬 5 Replies · 7 Thumbs · 3 days ago
+
+=>/scientiac 🐼 scientiac
+gemini:// might just be the only place where I don't mind seeing emojis with text. My brain just doesn't recognize emojis as icky when I'm here.
+=>/scientiac/f9b22d9921154207a0bac12dd89ca5f5 💬 1 Reply · 0 Thumbs · 3 days ago
+
+=>/lomos 🔠 lomos
+Does anyone here like Retro Tech? I know lots of Gemini Protocol Users love Retro Tech? But I'm just curious to see how many. I love 80's personal computers , Consoles. As well the WM-11 walkman and 2000's phones.
+=>/lomos/54038cde001f41bb9782a5ae1c0e4984 💬 2 Replies · 0 Thumbs · 3 days ago
+
+=>/oysta 🐚 oysta
+There should be a german word for schadenfreude
+=>/oysta/1ad9d3f36d894362b0b8d1ade64a77de 💬 0 Replies · 1 Thumb · 3 days ago
+
+=>/shassard 🌲 shassard
+Oh boy. My sister is flying out with her whole family for Christmas and at wife is anxious about feeding all those extra mouths. It's going to be fun.
+=>/shassard/21315e3c82404cee92abdf8396413f5b 💬 0 Replies · 0 Thumbs · 3 days ago
+
+=>/darquill 🦔 darquill
+I started a new gemini capsule if you wanna go and have a look: gemini://low-orbit.space
+=>/darquill/44ce832ecbce4a2db35548cb7a90544e 💬 7 Replies · 5 Thumbs · 3 days ago
+
+=>/darquill 🦔 darquill
+The u to undo in vim is too damn close to the i to insert! 😤
+=>/darquill/179d3a5ff87a4a38a17ca610531fcdaf 💬 4 Replies · 0 Thumbs · 4 days ago
+
+=>/el3ctron 🛞 el3ctron
+long live to tamales bro
+=>/el3ctron/e29ec2d0421a40d8979307f528b49436 💬 3 Replies · 3 Thumbs · 4 days ago
+
+=>/hakudzero 👽 hakudzero
+А сколько русских здесь есть? Один? Два? Давайте посчитаем! Итак, 0 - hakudzero. Кто следующий?
+=>/hakudzero/ff49d5d4d85b438ab54109c0bfa6c0c6 💬 2 Replies · 2 Thumbs · 4 days ago
+
+=>/knusper 🍪 knusper
+🎶 Competition Sound: Dek Bass from West Bengal Vol. 1 (Baalti, 2026) 🎶 -  🔊 🔊 🔊 compilation of earth shaking soundwaves used in legendary west bengal soundsystem battles, where the bass is so loud that the eyes almost pop out of the head... 🔊 🔊 🔊 - h ...
+=>/knusper/ee66e71d5f164ef49959e909b7da2407 💬 0 Replies · 0 Thumbs · 4 days ago
+
+=>/virtueisdead 😎 virtueisdead
+i just bought "spiced apples" at the store but like somehow without spice / like they are just regular apples that are somehow naturally "flavored" like cinnamon and spices / science has gone too far
+=>/virtueisdead/370e6fdd42fb493086bc1bdc933a627e 💬 3 Replies · 3 Thumbs · 4 days ago
+
+=>/shassard 🌲 shassard
+I admit, I have an addiction to strange keyboards. TIL: choc v2 keycaps are about 1mm smaller diameter than regular MX caps. Well, I guess that last order of keycaps was kinda useless.
+=>/shassard/ce236c92068d4bceaa74e9351122c9c4 💬 0 Replies · 1 Thumb · 4 days ago
+
+=>/oysta 🐚 oysta
+Punxsutawney Phil has seen a coupon and has determined that Black Friday will run for another two weeks
+=>/oysta/aef9688102be49a6b4e80daa803c3747 💬 0 Replies · 0 Thumbs · 4 days ago
+
+=>/oysta 🐚 oysta
+just spent 30 minutes adapting my Jekyll tooling to also produce a gemtext version of my web link tree home page
+=>/oysta/0b38d5e99ade4a958fcf7f188e01c76f 💬 2 Replies · 1 Thumb · 5 days ago
+
+=>/shassard 🌲 shassard
+Christmas decorations are up, and the Christmas music has been playing all afternoon. Let’s see if we can shake off the gloom and feel a bit better in time for Christmas. I’m trying not to be a humbug!
+=>/shassard/41adff31f00b4053be89b02ccc705197 💬 1 Reply · 4 Thumbs · 5 days ago
+
+=>/faolan 📖 faolan
+$600 vet bill just before Christmas. Pets are expensive :/
+=>/faolan/4c30257851e04289bf361cb12714d55f 💬 6 Replies · 1 Thumb · 5 days ago
+
+=>/yazmeendessertrose 🌸 yazmeendessertrose
+Greetings, I've just started a music gemlog!
+=>/yazmeendessertrose/143b217299a44ff3869f61afa0fc9cb4 💬 8 Replies · 3 Thumbs · 5 days ago
+
+=>/virtueisdead 😎 virtueisdead
+i just FINALLY updated my topsters after over an entire year (last one was last october) / it simultaneously changed more and less than i anticipated / https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yj4vddhepaogpbg34zlkubv4/bafkreigubu7kkfeuwnx ...
+=>/virtueisdead/14b5c8ce93434569a6d38dc878a2ba87 💬 0 Replies · 1 Thumb · 5 days ago
+
+=>/lieselotte ❤️ lieselotte
+This evening I listened to music…and every tune I listened to remembered me someone, who is no more alive. I know it is pretty normal for elderly people to experience this, but this does not make it easier to get used to it. This year I lost two of m ...
+=>/lieselotte/047c9d698557481b8b06fd9b7febb3b4 💬 2 Replies · 2 Thumbs · 5 days ago
+
+=>/darquill 🦔 darquill
+On Going Slow  This AI madness where everything needs to be done FAST is definitely pushing me the opposite direction for personal projects.  For example I'm developing a small roguelike game in Rust, just to learn the language. I'm coding manually ( ...
+=>/darquill/ed46e28a35fc489c9d3beb0ddb4ba812 💬 0 Replies · 3 Thumbs · 5 days ago
+
+=>/el3ctron 🛞 el3ctron
+full moon christmas
+=>/el3ctron/a193754e7f3345b8bc28f90afd7b30d7 💬 2 Replies · 4 Thumbs · 6 days ago
+
+=>/shassard 🌲 shassard
+Watching x-files and posting on Station. It feels like the 90's all over again.
+=>/shassard/8a5c98ddf6b746ddbec2d01a0bdd62ee 💬 3 Replies · 7 Thumbs · 6 days ago
+
+=>/oysta 🐚 oysta
+Rumours are swirling around that a frontier model has had a breakthrough with your mum
+=>/oysta/c228f6add43c4fed9eaebb1993b4f003 💬 2 Replies · 12 Thumbs · 6 days ago
+
+=>/darquill 🦔 darquill
+The older I get, the more I like serif fonts.
+=>/darquill/96ee51dc34784b74ac7d606855d15cc5 💬 6 Replies · 4 Thumbs · 6 days ago
+
+=>/faolan 📖 faolan
+I'm new here, just making my first log. I have only been on Gemini for a couple weeks now, so I'm still learning the ropes. I'm looking forward to getting into the community!
+=>/faolan/712e10db40cf4a06881af3d84cc1e61b 💬 3 Replies · 4 Thumbs · 6 days ago
+
+=>/half_elf_monk 🌲 half_elf_monk
+I would love it if someone could figure out how to make more cars open-source, even if it meant using Claude to accomplish this. It's nuts that the software on cars is full of closed-box telemetry. https://www.thedrive.com/news/man-hooks-up-his-1994- ...
+=>/half_elf_monk/95245384bd434f48a47499745afd75f4 💬 6 Replies · 0 Thumbs · 6 days ago
+
+=>/virtueisdead 😎 virtueisdead
+to everyone who struggles with feeling like they're a bad person; at least you don't sit outside a local library with a bluetooth speaker playing music at full volume / there is at least one person who does this weekly
+=>/virtueisdead/861c1b28b9f34ab5bc6999867377afcc 💬 2 Replies · 4 Thumbs · 6 days ago
+
+=>/oysta 🐚 oysta
+not sure what all this anthropic fuss is about, I broke encryption ages ago (wrote a buggy implementation that didn’t work)
+=>/oysta/d76910587c504565839360ddbfa74b4a 💬 1 Reply · 8 Thumbs · 1 week ago
+
+=>/b00ty4breakfast 👽 b00ty4breakfast
+people who shave their head because their hairline is receding are cowards and I have no respect for them.
+=>/b00ty4breakfast/8dd2bea4b94c43c9b6038b5abc16a57a 💬 6 Replies · 0 Thumbs · 1 week ago
+### Docking Bay Activity
+
+=>/thoma ✨ thoma docked ⏱ 16 hours ago
+=>/777luci ✨ 777luci docked ⏱ 1 day ago
+=>/jkossen ✨ jkossen docked ⏱ 1 day ago
+=>/diegopds ✨ diegopds docked ⏱ 2 days ago
+=>/reala ✨ reala docked ⏱ 2 days ago
+=>/feitphikz ✨ feitphikz docked ⏱ 3 days ago
+=>/pkthrt ✨ pkthrt docked ⏱ 3 days ago
+=>/yazmeendessertrose ✨ yazmeendessertrose docked ⏱ 5 days ago
+=>/faolan ✨ faolan docked ⏱ 1 week ago
+=>/three_epsilon ✨ three_epsilon docked ⏱ 1 week ago
+=>/moxie ✨ moxie docked ⏱ 1 week ago
+=>/wgx ✨ wgx docked ⏱ 1 week ago
+=>/shassard ✨ shassard docked ⏱ 1 week ago
+=>/oysta ✨ oysta docked ⏱ 1 week ago
+=>/76 ✨ 76 docked ⏱ 1 week ago
+
+### Station Diagnostics
+
+👥 Docked: 2476 · 💬 Logs: 10015 · 🕐 Activity: 18 minutes ago · 🕗 Uptime: 6 weeks
+
