@@ -209,7 +209,7 @@ class Client:
                     )
             except (OSError, TimeoutError) as e:
                 if attempt == self.retries:
-                    raise GeminiError(f"cannot connect to {host}:{port}: {e or 'timed out'}")
+                    raise GeminiError(f"cannot connect to {host}:{port}: {str(e) or 'timed out'}")
                 await asyncio.sleep(delay)
                 delay *= 2
 
