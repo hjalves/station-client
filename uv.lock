@@ -157,14 +157,14 @@ wheels = [
 
 [[package]]
 name = "gemkit"
-version = "0.1.0"
+version = "0.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/47/25/5e01e8f67c22f47d3a6b97db112172344b280192e72b366bc57f2fe50b9f/gemkit-0.1.0.tar.gz", hash = "sha256:feb278b2266658e82d1087f675ee069207888eaaacb4bf6529a1206055dcc059", size = 7388, upload-time = "2026-12-21T16:54:20.061Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/32/34/eecff6068c2625e36246353274b5ee3752318f1cdf2f876aa18cb0e8ee58/gemkit-0.1.1.tar.gz", hash = "sha256:e209310a5fe3cf6de6bf6f119d08c88c88f35b01a4f7ca93f0ebac9517a19855", size = 9449, upload-time = "2026-12-21T17:25:10.124Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c8/25/5c12630ec0dd30f5d70000649ca8026c766db4dcadc4423c840d97f07eff/gemkit-0.1.0-py3-none-any.whl", hash = "sha256:b299a15e774e30547679b2f395c73ab0aeb9978321546e2c3c7541dc756b6756", size = 8651, upload-time = "2026-12-21T16:54:19.144Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/cd/70976db0988a9d6151cc6999daa875dc98ca66d56b98ec52eea9e6b89d67/gemkit-0.1.1-py3-none-any.whl", hash = "sha256:f80ca71484f8fb7f9a790d11abeb72b260e93c164ce0d029bad8ec11c72b10da", size = 10736, upload-time = "2026-12-21T17:25:09.012Z" },
 ]
 
 [[package]]

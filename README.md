@@ -60,7 +60,7 @@ asyncio.run(main())
 
 The CLI pins server certificates (TOFU) in `~/.local/share/station-client/known_hosts.json`
 and scopes the client certificate to Station, so it isn't shown to other capsules.
-See gemkit for the details.
+See the [gemkit docs](https://gemkit.readthedocs.io/) for the details.
 
 `Station.tinylog(name)` is the cheapest way to get a user's complete history: one
 request returns every post with its creation time (minute precision, UTC) and reply/thumb
