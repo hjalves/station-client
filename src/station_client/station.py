@@ -13,9 +13,8 @@ import re
 from dataclasses import dataclass, field
 from urllib.parse import quote, urljoin
 
-from . import gemtext
-from .gemini import Client, GeminiError, Response, with_query
-from .gemtext import Heading, Link, Text
+from gemkit import Client, GeminiError, Response, gemtext, with_query
+from gemkit.gemtext import Heading, Link, Text
 
 BASE = "gemini://station.martinrue.com/"
 
