@@ -2,7 +2,7 @@ import asyncio
 
 import pytest
 
-from station_client.gemini import Response
+from gemkit import Response
 from station_client.station import BASE, Station, StationError
 
 PAGES = {

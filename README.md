@@ -1,7 +1,8 @@
 # station-client
 
-A Python client for [Station](gemini://station.martinrue.com/), the Gemini social capsule,
-plus the small asyncio Gemini client it runs on. The only dependency is `cryptography`.
+A Python client for [Station](gemini://station.martinrue.com/), the Gemini social capsule.
+It runs on [gemkit](https://github.com/hjalves/gemkit), a small asyncio
+Gemini client (TOFU, scoped client certificates, redirects, retries).
 
 ```sh
 uv sync
@@ -57,26 +58,16 @@ async def main():
 asyncio.run(main())
 ```
 
-`station_client.gemini.Client` works for any capsule:
-
-- **TOFU:** server certificate fingerprints are pinned in a JSON file
-  (`~/.local/share/station-client/known_hosts.json` for the CLI). A changed cert is
-  refused while the remembered one hasn't expired.
-- **Scoped client certificates:** the cert is only sent to URLs starting with
-  `cert_scope`, so your identity isn't shown to other capsules (for example after a redirect).
-- Follows redirects (up to 5, gemini:// only), retries connection failures (Station
-  sometimes times out on connect), accepts bodies that end without TLS close_notify.
-- Non-2x statuses come back as a `Response`, not exceptions. `with_query(url, text)`
-  answers 1x input prompts.
+The CLI pins server certificates (TOFU) in `~/.local/share/station-client/known_hosts.json`
+and scopes the client certificate to Station, so it isn't shown to other capsules.
+See the [gemkit docs](https://gemkit.readthedocs.io/) for the details.
 
 `Station.tinylog(name)` is the cheapest way to get a user's complete history: one
 request returns every post with its creation time (minute precision, UTC) and reply/thumb
 counts. Profile pages show 30 logs per page and only relative ages. Tinylogs have no
 author icon, and replies are only on thread pages.
 
-`station_client.gemtext.parse()` turns text/gemini into typed lines.
-
 ## Tests
 
 `uv run pytest`. Parsing runs against pages saved from the live Station in
-`tests/fixtures/`. Protocol tests use a local TLS server.
+`tests/fixtures/`.

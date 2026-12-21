@@ -10,9 +10,14 @@ import sys
 import textwrap
 from pathlib import Path
 
-from . import identity
-from .gemini import Client, GeminiError, default_data_dir
+from gemkit import Client, GeminiError, identity
+
 from .station import BASE, Post, Station
+
+
+def default_data_dir() -> Path:
+    base = os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share"
+    return Path(base) / "station-client"
 
 
 def _width() -> int:

@@ -1,7 +1,6 @@
 from pathlib import Path
 
-from station_client import gemtext
-from station_client.gemtext import Heading, Link, ListItem, Preformatted, Quote, Text
+from gemkit import gemtext
 from station_client.station import parse_front_page, parse_posts, parse_profile, parse_thread
 
 FIX = Path(__file__).parent / "fixtures"
@@ -9,14 +8,6 @@ FIX = Path(__file__).parent / "fixtures"
 
 def lines(name):
     return gemtext.parse((FIX / f"{name}.gmi").read_text())
-
-
-def test_gemtext_line_types():
-    src = "# T\n=> gemini://x/ X y\n=>\t/a\tB\n* item\n> q\n```alt\n=> not a link\n```\nplain\n#### four"
-    assert gemtext.parse(src) == [
-        Heading(1, "T"), Link("gemini://x/", "X y"), Link("/a", "B"), ListItem("item"),
-        Quote("q"), Preformatted("alt", ["=> not a link"]), Text("plain"), Text("#### four"),
-    ]
 
 
 def test_feed():

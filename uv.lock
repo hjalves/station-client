@@ -156,6 +156,18 @@ wheels = [
 ]
 
 [[package]]
+name = "gemkit"
+version = "0.1.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "cryptography" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/32/34/eecff6068c2625e36246353274b5ee3752318f1cdf2f876aa18cb0e8ee58/gemkit-0.1.1.tar.gz", hash = "sha256:e209310a5fe3cf6de6bf6f119d08c88c88f35b01a4f7ca93f0ebac9517a19855", size = 9449, upload-time = "2026-12-21T17:25:10.124Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d0/cd/70976db0988a9d6151cc6999daa875dc98ca66d56b98ec52eea9e6b89d67/gemkit-0.1.1-py3-none-any.whl", hash = "sha256:f80ca71484f8fb7f9a790d11abeb72b260e93c164ce0d029bad8ec11c72b10da", size = 10736, upload-time = "2026-12-21T17:25:09.012Z" },
+]
+
+[[package]]
 name = "iniconfig"
 version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -221,7 +233,7 @@ name = "station-client"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "cryptography" },
+    { name = "gemkit" },
 ]
 
 [package.dev-dependencies]
@@ -230,7 +242,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "cryptography", specifier = ">=51.0.1" }]
+requires-dist = [{ name = "gemkit", specifier = ">=0.1.0" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest", specifier = ">=9.2.0" }]
